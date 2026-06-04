@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeralyn Dumagan, LPT | Executive Operations & Customer Success Partner</title>
+    
+    <!-- External Typography & Icon Frameworks -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#1A2E40', // Executive Navy
+                            light: '#243E56',
+                            dark: '#101C27',
+                        },
+                        stone: {
+                            DEFAULT: '#ADCDDB', // Professional Stone powder blue
+                            light: '#E2EEF4',
+                            dark: '#7D9FB0',
+                        },
+                        sky: {
+                            DEFAULT: '#2082CB', // Clear Sky Blue
+                            light: '#4CA1E2',
+                            dark: '#155F97',
+                        },
+                        gold: {
+                            DEFAULT: '#D4AF37', // Custom metallic gold highlight accent
+                            light: '#F3E5AB',
+                            dark: '#AA7C11',
+                        }
+                    },
+                    fontFamily: {
+                        playfair: ['"Playfair Display"', 'serif'],
+                        inter: ['"Inter"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'premium': '0 20px 50px rgba(26, 46, 64, 0.08)',
+                        'gold-glow': '0 0 25px rgba(212, 175, 55, 0.3)',
+                        'sky-glow': '0 0 25px rgba(32, 130, 203, 0.2)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8FAFC;
+        }
+        h1, h2, h3, .font-playfair {
+            font-family: 'Playfair Display', serif;
+        }
+        .glow-effect:hover {
+            box-shadow: 0 0 30px rgba(32, 130, 203, 0.3);
+            transition: all 0.4s ease;
+        }
+        .glass-header {
+            background: rgba(26, 46, 64, 0.95);
+            backdrop-filter: blur(12px);
+        }
+        .active-tab {
+            border-left: 4px solid #2082CB;
+            background-color: rgba(32, 130, 203, 0.08);
+            color: #1A2E40 !important;
+            font-weight: 600;
+        }
+        /* Custom animated gradient border for brand accents */
+        .gradient-border {
+            position: relative;
+            background: linear-gradient(to right, #1A2E40, #2082CB, #D4AF37);
+            padding: 2px;
+            border-radius: 12px;
+        }
+        .gradient-border-inner {
+            background: white;
+            border-radius: 10px;
+        }
+        @keyframes spin-slow {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .animate-spin-slow {
+            animation: spin-slow 20s linear infinite;
+        }
+    </style>
+</head>
+<body class="text-slate-800 selection:bg-sky-100 selection:text-navy overflow-x-hidden">
+
+    <div id="toastNotification" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-500 flex items-center p-4 space-x-3 w-full max-w-sm bg-white rounded-2xl shadow-premium border-l-4 border-sky" role="alert">
+        <div class="inline-flex items-center justify-center flex-shrink-0 w-8 h-8 text-sky bg-sky-50 rounded-lg">
+            <i class="fa-solid id-icon fa-circle-check"></i>
+        </div>
+        <div class="flex-1 text-sm font-medium text-slate-700" id="toastMessage">
+            Action completed successfully!
+        </div>
+        <button type="button" onclick="closeToast()" class="text-slate-400 hover:text-slate-900 rounded-lg focus:ring-2 focus:ring-slate-300 p-1.5 hover:bg-slate-100 inline-flex h-8 w-8 justify-center items-center">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <nav class="sticky top-0 z-40 glass-header border-b border-navy-light/10 text-white transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Brand Monogram/Identity -->
+            <a href="#hero" class="flex items-center space-x-3 group">
+                <div class="w-12 h-12 rounded-xl bg-navy-dark flex items-center justify-center border border-stone/20 shadow-md transform transition group-hover:scale-105 p-1">
+                    <!-- Accurate SVG Logo: Gear + Lock + Needle/Thread -->
+                    <svg class="w-10 h-10" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Golden Gear Outer Teeth -->
+                        <path d="M50 20C48.5 20 47.5 19 47 17.5L46 13C46 12 45 11.5 44 11.5C41.5 12 39 13 36.8 14.5C36 15 35.5 16 35.5 17L36.5 21.5C36.5 23 35.5 24 34 24.5C32.5 25 31 24.5 30 23.5L26.5 20.5C25.8 19.8 24.5 19.8 23.8 20.5C21.8 22.2 20.2 24.2 19 26.5C18.5 27.5 18.5 28.5 19.2 29.2L22.5 32.2C23.5 33.2 23.8 34.8 23.2 36C22.8 37.2 21.8 38 20.2 38H15.5C14.5 38 13.5 39 13.2 40C12.8 42.5 12.8 45 13.2 47.5C13.5 48.5 14.5 49.5 15.5 49.5H20.2C21.8 49.5 22.8 50.3 23.2 51.5C23.8 52.7 23.5 54.3 22.5 55.3L19.2 58.3C18.5 59 18.5 60 19 61C20.2 63.3 21.8 65.3 23.8 67C24.5 67.7 25.8 67.7 26.5 67L30 64C31 63 32.5 62.5 34 63C35.5 63.5 36.5 64.5 36.5 66L35.5 70.5C35.5 71.5 36 72.5 36.8 73C39 74.5 41.5 75.5 44 76C45 76 46 75.5 46 74.5L47 70C47.5 68.5 48.5 67.5 50 67.5C51.5 67.5 52.5 68.5 53 70L54 74.5C54 75.5 55 76 56 76C58.5 75.5 61 74.5 63.2 73C64 72.5 64.5 71.5 64.5 70.5L63.5 66C63.5 64.5 64.5 63.5 66 63C67.5 62.5 69 63 70 64L73.5 67C74.2 67.7 75.5 67.7 76.2 67C78.2 65.3 79.8 63.3 81 61C81.5 60 81.5 59 80.8 58.3L77.5 55.3C76.5 54.3 76.2 52.7 76.8 51.5C77.2 50.3 78.2 49.5 79.8 49.5H84.5C85.5 49.5 86.5 48.5 86.8 47.5C87.2 45 87.2 42.5 86.8 40C86.5 39 85.5 38 84.5 38H79.8C78.2 38 77.2 37.2 76.8 36C76.2 34.8 76.5 33.2 77.5 32.2L80.8 29.2C81.5 28.5 81.5 27.5 81 26.5C79.8 24.2 78.2 22.2 76.2 20.5C75.5 19.8 74.2 19.8 73.5 20.5L70 23.5C69 24.5 67.5 25 66 24.5C64.5 24 63.5 23 63.5 21.5L64.5 17C64.5 16 64 15 63.2 14.5C61 13 58.5 12 56 11.5C55 11.5 54 12 54 13L53 17.5C52.5 19 51.5 20 50 20Z" fill="#D4AF37" stroke="#1A2E40" stroke-width="2"/>
+                        <!-- Dark Inner Core -->
+                        <circle cx="50" cy="50" r="21" fill="#1A2E40"/>
+                        <!-- Padlock Shackle -->
+                        <path d="M41 45V38C41 33 45 29 50 29C55 29 59 33 59 38V45" stroke="#E2EEF4" stroke-width="4.5" stroke-linecap="round"/>
+                        <!-- Padlock body -->
+                        <rect x="36" y="44" width="28" height="20" rx="3" fill="#D4AF37"/>
+                        <!-- Padlock Keyhole -->
+                        <circle cx="50" cy="51" r="2.5" fill="#1A2E40"/>
+                        <path d="M48.5 53L51.5 53L52.5 58L47.5 58 Z" fill="#1A2E40"/>
+                        <!-- Sewing Needle (Diagonal) -->
+                        <path d="M22 78 L78 22" stroke="#ADCDDB" stroke-width="4.5" stroke-linecap="round"/>
+                        <ellipse cx="73" cy="27" rx="1" ry="3" transform="rotate(45 73 27)" fill="#1A2E40"/>
+                        <!-- Needle thread loop -->
+                        <path d="M73 27 C85 15, 90 35, 78 45 C70 51, 65 35, 75 30" stroke="#2082CB" stroke-width="2" fill="none" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="text-lg font-bold tracking-tight block">Jeralyn Dumagan<span class="text-stone">, LPT</span></span>
+                    <span class="text-[10px] text-stone uppercase tracking-widest block font-medium">Virtual Operations Partner</span>
+                </div>
+            </a>
+
+            <!-- Interactive Desktop Links -->
+            <div class="hidden lg:flex items-center space-x-8 font-medium">
+                <a href="#about" class="text-stone-light hover:text-sky transition duration-300 text-sm">About Me & Edge</a>
+                <a href="#services" class="text-stone-light hover:text-sky transition duration-300 text-sm">Services Suite</a>
+                <a href="#interactive-preview" class="text-stone-light hover:text-sky transition duration-300 text-sm">Live Portal Preview</a>
+                <a href="#social-ecosystem" class="text-stone-light hover:text-sky transition duration-300 text-sm">Executive Hub</a>
+                <a href="#contact" class="bg-sky text-white px-5 py-2.5 rounded-xl hover:bg-sky-dark transition-all duration-300 hover:shadow-sky-glow text-sm font-semibold">Initiate Audit</a>
+            </div>
+
+            <!-- Interactive Mobile Navigation Toggle -->
+            <button onclick="toggleMobileMenu()" class="lg:hidden text-white hover:text-sky transition focus:outline-none" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars text-2xl" id="menuIcon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-navy-dark border-t border-navy-light/20 px-6 py-6 space-y-4 transition-all duration-300">
+            <a href="#about" onclick="toggleMobileMenu()" class="block text-stone hover:text-sky transition text-base font-medium">About Me & Edge</a>
+            <a href="#services" onclick="toggleMobileMenu()" class="block text-stone hover:text-sky transition text-base font-medium">Services Suite</a>
+            <a href="#interactive-preview" onclick="toggleMobileMenu()" class="block text-stone hover:text-sky transition text-base font-medium">Live Portal Preview</a>
+            <a href="#social-ecosystem" onclick="toggleMobileMenu()" class="block text-stone hover:text-sky transition text-base font-medium">Executive Hub</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="block w-full text-center bg-sky text-white px-5 py-3 rounded-xl hover:bg-sky-dark transition text-base font-semibold">Initiate Audit</a>
+        </div>
+    </nav>
+
+    <header id="hero" class="relative bg-gradient-to-b from-navy to-navy-light text-white py-24 lg:py-32 px-6 overflow-hidden">
+        <!-- Abstract Tech Grid Overlays in Background -->
+        <div class="absolute inset-0 opacity-10 bg-[linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:30px_30px]"></div>
+        <div class="absolute -top-40 -right-40 w-96 h-96 bg-sky/20 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-stone/20 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto relative z-10 grid lg:grid-cols-12 gap-12 items-center">
+            <!-- Left Info Block -->
+            <div class="lg:col-span-7 space-y-8 text-left">
+                <div class="inline-flex items-center space-x-2 bg-white/10 px-4 py-2 rounded-full border border-white/10">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span class="text-xs font-semibold tracking-wider uppercase text-stone-light">Accepting Selective Client Partnerships</span>
+                </div>
+                
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-none text-white">
+                    Syncing Operational Realities. <br class="hidden sm:inline">
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky to-stone">Crafting Tailored Solutions</span> <br>
+                    for Growth That Lasts.
+                </h1>
+                
+                <p class="text-lg text-stone-light leading-relaxed max-w-2xl">
+                    I translate complex operational friction into beautifully structured, teachable systems. Combining the rigid precision of business management with the communication mechanics of a <strong class="text-white font-semibold">Licensed Professional Teacher (LPT)</strong>, I safeguard stability for high-growth digital brands.
+                </p>
+
+                <!-- Core Credo Bullets -->
+                <div class="grid sm:grid-cols-3 gap-4 pt-4 text-sm font-medium text-stone-light">
+                    <div class="flex items-center space-x-2.5">
+                        <i class="fa-solid fa-shield-halved text-sky text-base"></i>
+                        <span>Process Enforcement</span>
+                    </div>
+                    <div class="flex items-center space-x-2.5">
+                        <i class="fa-solid fa-gears text-sky text-base"></i>
+                        <span>Workflow Engineering</span>
+                    </div>
+                    <div class="flex items-center space-x-2.5">
+                        <i class="fa-solid fa-graduation-cap text-sky text-base"></i>
+                        <span>SOP Standardization</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#interactive-preview" class="bg-sky text-white px-8 py-4 rounded-xl font-bold hover:bg-sky-dark transition-all duration-300 transform hover:-translate-y-1 shadow-lg hover:shadow-sky-glow flex items-center space-x-3">
+                        <span>Explore Operations Hub</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#social-ecosystem" class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-8 py-4 rounded-xl font-bold hover:bg-white/20 transition-all duration-300 transform hover:-translate-y-1 flex items-center space-x-2">
+                        <i class="fa-brands fa-linkedin text-stone"></i>
+                        <span>Executive LinkedIn Hub</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Profile Visual Frame -->
+            <div class="lg:col-span-5 relative flex justify-center">
+                <!-- Outer Interactive Glow Panel -->
+                <div class="relative w-80 sm:w-96 aspect-[4/5] rounded-3xl bg-gradient-to-tr from-navy-light to-stone p-[2px] shadow-2xl overflow-hidden group hover:shadow-sky-glow transition-all duration-500">
+                    <div class="absolute inset-0 bg-navy-dark opacity-35 group-hover:opacity-10 transition duration-500"></div>
+                    <!-- High Resolution Portrait of Jeralyn -->
+                    <img src="ChatGPT Image May 28, 2026, 11_42_19 AM.png" alt="Jeralyn Dumagan, LPT" class="w-full h-full object-cover rounded-[22px] transform transition duration-700 group-hover:scale-105" onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=600&auto=format&fit=crop'">
+                    
+                    <!-- Brand Accent Overlay -->
+                    <div class="absolute top-4 right-4 bg-navy/90 backdrop-blur-md p-3 rounded-2xl border border-white/10 shadow-lg flex items-center space-x-2 group-hover:border-gold transition">
+                        <i class="fa-solid fa-graduation-cap text-gold text-lg"></i>
+                        <div>
+                            <span class="text-xs font-bold text-white block leading-none">Official Identity</span>
+                            <span class="text-[9px] text-stone-light block">Verified LPT Partner</span>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Profile Tag -->
+                    <div class="absolute bottom-4 left-4 right-4 bg-navy/95 backdrop-blur-md p-4 rounded-2xl border border-white/10 shadow-lg">
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <h3 class="text-sm font-bold text-white font-playfair">Jeralyn Dumagan, LPT</h3>
+                                <p class="text-[10px] text-stone uppercase tracking-widest font-semibold">Executive Virtual Assistant</p>
+                            </div>
+                            <div class="px-2.5 py-1 bg-sky/20 rounded-lg text-sky text-[10px] font-bold border border-sky/30">
+                                ACTIVE
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-20 lg:py-28 px-6 bg-white relative">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-16 items-center">
+            
+            <!-- Left Panel (lg:col-span-5): Beautiful Profile Frame & Pinpointed Location Card -->
+            <div class="lg:col-span-5 space-y-6">
+                <div class="relative w-full aspect-[4/5] overflow-hidden rounded-3xl shadow-2xl border-4 border-white mb-6 group">
+                    <img src="ChatGPT Image May 28, 2026, 11_42_19 AM.png" alt="Jeralyn Dumagan, LPT - Professional Portrait" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=600&auto=format&fit=crop'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-dark/80 via-transparent to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <span class="text-xs font-bold text-stone uppercase tracking-widest block mb-1">CURRENT BASE</span>
+                        <h4 class="text-lg font-bold font-playfair"><i class="fa-solid fa-location-dot text-sky mr-2"></i>Alegria, Caraga, Philippines</h4>
+                    </div>
+                </div>
+
+                <!-- Geo-Location Feature Badge -->
+                <div class="p-5 bg-slate-50 rounded-2xl border border-slate-100 flex items-start space-x-4">
+                    <div class="w-12 h-12 rounded-xl bg-sky/10 flex items-center justify-center text-sky text-xl flex-shrink-0">
+                        <i class="fa-solid fa-earth-asia"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-navy text-xs uppercase tracking-wider">Geographic Alignment</h4>
+                        <p class="text-xs text-slate-500 mt-1">Operating synchronously from Alegria, Caraga, Surigao del Norte, Philippines, supporting international and local schedules flawlessly.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Panel (lg:col-span-7): Dedicated Bio Text and Verified LPT Edge -->
+            <div class="lg:col-span-7 space-y-8">
+                <div class="inline-block px-3.5 py-1.5 bg-stone-light rounded-lg text-navy font-bold text-xs uppercase tracking-widest border border-stone">
+                    BIOGRAPHY & VALUE ALIGNMENT
+                </div>
+                
+                <h2 class="text-3xl sm:text-4xl text-navy font-bold tracking-tight">
+                    Meet <span class="text-sky">Jeralyn Dumagan, LPT</span>
+                </h2>
+
+                <!-- Verbatim Personal Biography with styled callout quotes -->
+                <div class="relative bg-gradient-to-r from-slate-50 to-white p-6 sm:p-8 rounded-3xl border-l-4 border-sky space-y-4 shadow-sm">
+                    <i class="fa-solid fa-quote-left text-sky/20 text-4xl absolute top-4 right-6 pointer-events-none"></i>
+                    <p class="text-slate-700 leading-relaxed text-sm font-medium italic sm:text-base">
+                        "Jeralyn Dumagan, LPT is a resilient and hardworking professional who worked as a store saleslady during high school, overcame financial hardships, and pursued her education despite facing bullying and limited resources. Through determination, faith, and self-support—including working, running an online side hustle, and financing her own second degree—she earned a degree in Business Administration and later became a Licensed Professional Teacher. Today, she brings strong skills in administration, communication, customer service, organization, and problem-solving, with a passion for helping individuals and businesses succeed."
+                    </p>
+                </div>
+
+                <!-- Highlighted Skills Grid -->
+                <div class="space-y-3">
+                    <h4 class="text-xs font-bold text-navy uppercase tracking-widest">Demonstrated Skill Matrix</h4>
+                    <div class="flex flex-wrap gap-2.5">
+                        <span class="px-3 py-1.5 bg-navy/5 text-navy border border-navy/10 text-xs font-semibold rounded-lg flex items-center space-x-1.5">
+                            <i class="fa-solid fa-folder-open text-sky text-[10px]"></i>
+                            <span>Administration</span>
+                        </span>
+                        <span class="px-3 py-1.5 bg-navy/5 text-navy border border-navy/10 text-xs font-semibold rounded-lg flex items-center space-x-1.5">
+                            <i class="fa-solid fa-comments text-sky text-[10px]"></i>
+                            <span>Communication</span>
+                        </span>
+                        <span class="px-3 py-1.5 bg-navy/5 text-navy border border-navy/10 text-xs font-semibold rounded-lg flex items-center space-x-1.5">
+                            <i class="fa-solid fa-headset text-sky text-[10px]"></i>
+                            <span>Customer Service</span>
+                        </span>
+                        <span class="px-3 py-1.5 bg-navy/5 text-navy border border-navy/10 text-xs font-semibold rounded-lg flex items-center space-x-1.5">
+                            <i class="fa-solid fa-sitemap text-sky text-[10px]"></i>
+                            <span>Organization</span>
+                        </span>
+                        <span class="px-3 py-1.5 bg-navy/5 text-navy border border-navy/10 text-xs font-semibold rounded-lg flex items-center space-x-1.5">
+                            <i class="fa-solid fa-puzzle-piece text-sky text-[10px]"></i>
+                            <span>Problem-Solving</span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Strategic Pedagogy Context -->
+                <div class="grid sm:grid-cols-2 gap-6 pt-4 border-t border-slate-100">
+                    <div class="space-y-1">
+                        <h4 class="font-bold text-navy text-sm">SOP Lesson Planning</h4>
+                        <p class="text-xs text-slate-500">I write standard operating procedures using pedagogical scaffolding, making them instantly understandable and actionable for any team member.</p>
+                    </div>
+                    <div class="space-y-1">
+                        <h4 class="font-bold text-navy text-sm">Process Enforcement</h4>
+                        <p class="text-xs text-slate-500">I apply classroom discipline to your digital workspace—monitoring deadlines, auditing databases, and ensuring systems are followed perfectly.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="services" class="py-20 lg:py-28 px-6 bg-slate-50 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto space-y-16">
+            
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <div class="inline-block px-3.5 py-1.5 bg-sky-light/10 rounded-lg text-sky font-bold text-xs uppercase tracking-widest border border-sky/10">
+                    Capabilities Matrix
+                </div>
+                <h2 class="text-3xl sm:text-4xl text-navy font-bold tracking-tight">
+                    Custom Operational Modules Built to Scale
+                </h2>
+                <p class="text-slate-600 text-base leading-relaxed">
+                    Designed around precise business workflows—offering targeted, secure, and structured assistance for modern enterprise operations.
+                </p>
+            </div>
+
+            <!-- Balanced 5-Card Grid Framework -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1: Admin Support -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200/60 shadow-sm hover:shadow-premium transition-all duration-300 space-y-5 group relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-navy/[0.02] rounded-bl-full group-hover:bg-sky/[0.05] transition duration-300"></div>
+                    <div class="w-12 h-12 rounded-xl bg-navy/5 flex items-center justify-center text-navy text-xl group-hover:bg-navy group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-clipboard-check"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy font-playfair group-hover:text-sky transition">Admin Support</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Efficient management of day-to-day business operations. Including comprehensive email vetting, automated calendar alignment, and meeting briefing summaries.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-2 border-t border-slate-100 pt-4 font-medium">
+                        <li><i class="fa-solid fa-check text-sky mr-2"></i>Inbox Zero Strategy Implementation</li>
+                        <li><i class="fa-solid fa-check text-sky mr-2"></i>Executive Calendar Optimization</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: Tech Support -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200/60 shadow-sm hover:shadow-premium transition-all duration-300 space-y-5 group relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-navy/[0.02] rounded-bl-full group-hover:bg-sky/[0.05] transition duration-300"></div>
+                    <div class="w-12 h-12 rounded-xl bg-sky/10 flex items-center justify-center text-sky text-xl group-hover:bg-sky group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy font-playfair group-hover:text-sky transition">Tech Support</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Setting up and managing robust administrative software. Integration of asynchronous communication dashboards, CRM data structures, and secure API keys.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-2 border-t border-slate-100 pt-4 font-medium">
+                        <li><i class="fa-solid fa-check text-sky mr-2"></i>Workspace Software Integrations</li>
+                        <li><i class="fa-solid fa-check text-sky mr-2"></i>Troubleshooting & Automation</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3: Customer Support & Communication (Replacing Research & Reports) -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200/60 shadow-sm hover:shadow-premium transition-all duration-300 space-y-5 group relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-navy/[0.02] rounded-bl-full group-hover:bg-sky/[0.05] transition duration-300"></div>
+                    <div class="w-12 h-12 rounded-xl bg-navy/5 flex items-center justify-center text-navy text-xl group-hover:bg-navy group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy font-playfair group-hover:text-sky transition">Customer Support</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Delivering exceptional stakeholder engagement and communication systems. Standardizing responses, managing client ticketing flows, and preserving brand trust.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-2 border-t border-slate-100 pt-4 font-medium">
+                        <li><i class="fa-solid fa-check text-sky mr-2"></i>Standardized Communication Playbooks</li>
+                        <li><i class="fa-solid fa-check text-sky mr-2"></i>High-Retention Stakeholder Support</li>
+                    </ul>
+                </div>
+
+                <!-- Card 4: Process Enforcement -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200/60 shadow-sm hover:shadow-premium transition-all duration-300 space-y-5 group relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-navy/[0.02] rounded-bl-full group-hover:bg-sky/[0.05] transition duration-300"></div>
+                    <div class="w-12 h-12 rounded-xl bg-sky/10 flex items-center justify-center text-sky text-xl group-hover:bg-sky group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy font-playfair group-hover:text-sky transition">Process Enforcement</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Structuring scalable digital environments. I act as an operational gatekeeper, validating compliance with designated checklists and project metrics.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-2 border-t border-slate-100 pt-4 font-medium">
+                        <li><i class="fa-solid fa-check text-sky mr-2"></i>Checklist Compliance Monitoring</li>
+                        <li><i class="fa-solid fa-check text-sky mr-2"></i>Workflow Guardrails & Quality Audits</li>
+                    </ul>
+                </div>
+
+                <!-- Card 5: Calendar & Email -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200/60 shadow-sm hover:shadow-premium transition-all duration-300 space-y-5 group relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-navy/5 flex items-center justify-center text-navy text-xl group-hover:bg-navy group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy font-playfair group-hover:text-sky transition">Calendar & Email</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Preserving executive time. Categorization of essential client communication, filtering of incoming sales drafts, and clear scheduling mapping.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-2 border-t border-slate-100 pt-4 font-medium">
+                        <li><i class="fa-solid fa-check text-sky mr-2"></i>Time-blocking Schedules</li>
+                        <li><i class="fa-solid fa-check text-sky mr-2"></i>Priority Communication Pathways</li>
+                    </ul>
+                </div>
+
+                <!-- Card 6: Document Management -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200/60 shadow-sm hover:shadow-premium transition-all duration-300 space-y-5 group relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-navy/[0.02] rounded-bl-full group-hover:bg-sky/[0.05] transition duration-300"></div>
+                    <div class="w-12 h-12 rounded-xl bg-sky/10 flex items-center justify-center text-sky text-xl group-hover:bg-sky group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-folder-tree"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy font-playfair group-hover:text-sky transition">Document Management</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Structuring folders so metadata is clear. Organizing assets with precise categorization schemas, ensuring immediate availability at any scale.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-2 border-t border-slate-100 pt-4 font-medium">
+                        <li><i class="fa-solid fa-check text-sky mr-2"></i>Folder Taxonomy Harmonization</li>
+                        <li><i class="fa-solid fa-check text-sky mr-2"></i>Central Knowledge Base Creation</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="interactive-preview" class="py-20 lg:py-28 px-6 bg-navy text-white relative">
+        <div class="absolute inset-0 opacity-5 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:24px_24px]"></div>
+        
+        <div class="max-w-7xl mx-auto space-y-12 relative z-10">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <span class="px-3 py-1 bg-white/10 rounded-full text-stone text-xs font-bold uppercase tracking-wider">Live System Simulation</span>
+                <h2 class="text-3xl sm:text-4xl text-white font-bold tracking-tight">
+                    The Interactive Operations Portal
+                </h2>
+                <p class="text-stone-light text-sm">
+                    Replicating professional dashboards. Click through the sidebar to explore active live tasks, services, and updated billing matrices.
+                </p>
+            </div>
+
+            <!-- Virtual Tablet Framework -->
+            <div class="bg-white rounded-3xl p-4 sm:p-6 shadow-2xl text-slate-800 border border-white/10 max-w-5xl mx-auto">
+                <div class="grid lg:grid-cols-12 gap-6">
+                    
+                    <!-- Left Sidebar inside Tablet -->
+                    <div class="lg:col-span-3 bg-navy rounded-2xl p-4 text-white space-y-6">
+                        <div class="flex items-center space-x-3 border-b border-white/10 pb-4">
+                            <div class="w-8 h-8 rounded-lg bg-sky flex items-center justify-center p-0.5">
+                                <svg class="w-7 h-7" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="50" cy="50" r="45" stroke="#D4AF37" stroke-width="4"/>
+                                    <path d="M40 45V38C40 33 44 29 49 29C54 29 58 33 58 38V45" stroke="#E2EEF4" stroke-width="4" stroke-linecap="round"/>
+                                    <rect x="35" y="44" width="28" height="20" rx="3" fill="#D4AF37"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold block leading-none">JERALYN</span>
+                                <span class="text-[9px] text-stone font-medium uppercase tracking-widest block mt-0.5">DUMAGAN, LPT</span>
+                            </div>
+                        </div>
+
+                        <!-- Menu Actions -->
+                        <div class="space-y-1.5" id="dashboardTabs">
+                            <button onclick="switchTab('tab-dash')" id="tab-dash-btn" class="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl text-xs font-medium text-stone-light hover:bg-white/5 active-tab transition">
+                                <i class="fa-solid fa-chart-line w-4"></i>
+                                <span>Overview Hub</span>
+                            </button>
+                            <button onclick="switchTab('tab-tasks')" id="tab-tasks-btn" class="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl text-xs font-medium text-stone-light hover:bg-white/5 transition">
+                                <i class="fa-solid fa-list-check w-4"></i>
+                                <span>Task Enforcer</span>
+                            </button>
+                            <button onclick="switchTab('tab-services')" id="tab-services-btn" class="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl text-xs font-medium text-stone-light hover:bg-white/5 transition">
+                                <i class="fa-solid fa-gears w-4"></i>
+                                <span>Core Services</span>
+                            </button>
+                            <button onclick="switchTab('tab-invoice')" id="tab-invoice-btn" class="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl text-xs font-medium text-stone-light hover:bg-white/5 transition">
+                                <i class="fa-solid fa-file-invoice-dollar w-4"></i>
+                                <span>Live Invoicing</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Right Main Display Pane inside Tablet -->
+                    <div class="lg:col-span-9 bg-slate-50 rounded-2xl p-6 min-h-[400px] flex flex-col justify-between border border-slate-200">
+                        
+                        <!-- TAB: Overview Hub -->
+                        <div id="tab-dash" class="space-y-6">
+                            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b border-slate-200 pb-4">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-12 h-12 rounded-full border-2 border-sky overflow-hidden bg-slate-200">
+                                        <img src="ChatGPT Image May 28, 2026, 11_42_19 AM.png" alt="Jeralyn Dumagan, LPT" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=200&auto=format&fit=crop'">
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-navy text-base">Jeralyn Dumagan, LPT</h4>
+                                        <p class="text-xs text-slate-500 font-medium">Executive Operations & Customer Success Partner</p>
+                                    </div>
+                                </div>
+                                <button onclick="triggerNotification('Initializing operational task module...')" class="bg-sky text-white px-4 py-2 rounded-xl text-xs font-bold hover:bg-sky-dark transition flex items-center space-x-2 shadow-sm">
+                                    <i class="fa-solid fa-plus"></i>
+                                    <span>New Task</span>
+                                </button>
+                            </div>
+
+                            <div class="grid sm:grid-cols-3 gap-4">
+                                <div class="bg-white p-4 rounded-xl border border-slate-200/80 space-y-1 shadow-sm">
+                                    <span class="text-xs text-slate-500 font-medium block">Active Processes</span>
+                                    <span class="text-2xl font-bold text-navy block">06 Modules</span>
+                                    <span class="text-[10px] text-emerald-600 font-bold block"><i class="fa-solid fa-arrow-trend-up"></i> Full Compliance</span>
+                                </div>
+                                <div class="bg-white p-4 rounded-xl border border-slate-200/80 space-y-1 shadow-sm">
+                                    <span class="text-xs text-slate-500 font-medium block">Enforced Standardizations</span>
+                                    <span class="text-2xl font-bold text-sky block">14 Procedures</span>
+                                    <span class="text-[10px] text-emerald-600 font-bold block"><i class="fa-solid fa-shield-halved"></i> Audit Verified</span>
+                                </div>
+                                <div class="bg-white p-4 rounded-xl border border-slate-200/80 space-y-1 shadow-sm">
+                                    <span class="text-xs text-slate-500 font-medium block">Monthly Reclaimed Hours</span>
+                                    <span class="text-2xl font-bold text-navy block">54.5 Hours</span>
+                                    <span class="text-[10px] text-sky font-bold block"><i class="fa-solid fa-user-clock"></i> 2.2 Days Saved</span>
+                                </div>
+                            </div>
+
+                            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 space-y-4 shadow-sm">
+                                <h5 class="text-sm font-bold text-navy uppercase tracking-wider flex items-center space-x-2">
+                                    <i class="fa-solid fa-shield text-sky"></i>
+                                    <span>Brand Credo Implementation</span>
+                                </h5>
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    I merge standard workflow structures with rigorous compliance frameworks. Every incoming data thread is systematically sorted, communication pipelines are optimized, and SOP databases are continuously modernized.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- TAB: Task Enforcer -->
+                        <div id="tab-tasks" class="hidden space-y-6">
+                            <div>
+                                <h4 class="font-bold text-navy text-lg">System Compliance & Task Enforcer</h4>
+                                <p class="text-xs text-slate-500">Live system task execution checklist. Check off actions to simulate real-time compliance operations.</p>
+                            </div>
+
+                            <!-- Interactive To-Do List (Cleaned from Research) -->
+                            <div class="space-y-3" id="taskListContainer">
+                                <div class="flex items-center justify-between p-3.5 bg-white rounded-xl border border-slate-200 hover:border-sky/40 transition">
+                                    <div class="flex items-center space-x-3">
+                                        <input type="checkbox" id="task1" onchange="updateTaskProgress()" class="w-4.5 h-4.5 text-sky rounded border-slate-300 focus:ring-sky" checked>
+                                        <label for="task1" class="text-xs font-semibold text-slate-700">Audit Calendar Schedule & Map Weekly Time-blocks</label>
+                                    </div>
+                                    <span class="px-2 py-0.5 bg-emerald-100 text-emerald-800 text-[9px] font-bold rounded-md">COMPLETED</span>
+                                </div>
+                                <div class="flex items-center justify-between p-3.5 bg-white rounded-xl border border-slate-200 hover:border-sky/40 transition">
+                                    <div class="flex items-center space-x-3">
+                                        <input type="checkbox" id="task2" onchange="updateTaskProgress()" class="w-4.5 h-4.5 text-sky rounded border-slate-300 focus:ring-sky" checked>
+                                        <label for="task2" class="text-xs font-semibold text-slate-700">Audit Inbox Taxonomy & Segment Sales Pipeline Drafts</label>
+                                    </div>
+                                    <span class="px-2 py-0.5 bg-emerald-100 text-emerald-800 text-[9px] font-bold rounded-md">COMPLETED</span>
+                                </div>
+                                <div class="flex items-center justify-between p-3.5 bg-white rounded-xl border border-slate-200 hover:border-sky/40 transition">
+                                    <div class="flex items-center space-x-3">
+                                        <input type="checkbox" id="task3" onchange="updateTaskProgress()" class="w-4.5 h-4.5 text-sky rounded border-slate-300 focus:ring-sky">
+                                        <label for="task3" class="text-xs font-semibold text-slate-700">Draft Pedagogical SOP for New Onboarding Systems</label>
+                                    </div>
+                                    <span class="px-2 py-0.5 bg-amber-100 text-amber-800 text-[9px] font-bold rounded-md">PENDING</span>
+                                </div>
+                                <div class="flex items-center justify-between p-3.5 bg-white rounded-xl border border-slate-200 hover:border-sky/40 transition">
+                                    <div class="flex items-center space-x-3">
+                                        <input type="checkbox" id="task4" onchange="updateTaskProgress()" class="w-4.5 h-4.5 text-sky rounded border-slate-300 focus:ring-sky">
+                                        <label for="task4" class="text-xs font-semibold text-slate-700">Optimize inbox taxonomy & email templates</label>
+                                    </div>
+                                    <span class="px-2 py-0.5 bg-amber-100 text-amber-800 text-[9px] font-bold rounded-md">PENDING</span>
+                                </div>
+                            </div>
+
+                            <!-- Progress Track -->
+                            <div class="space-y-2">
+                                <div class="flex justify-between text-xs font-bold text-navy">
+                                    <span>Overall Module Compliance</span>
+                                    <span id="taskProgressPercentage">50%</span>
+                                </div>
+                                <div class="w-full bg-slate-200 h-2.5 rounded-full overflow-hidden">
+                                    <div id="taskProgressBar" class="bg-gradient-to-r from-sky to-emerald-400 h-full transition-all duration-500" style="width: 50%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- TAB: Core Services -->
+                        <div id="tab-services" class="hidden space-y-4">
+                            <div>
+                                <h4 class="font-bold text-navy text-lg">Teachable Service Frameworks</h4>
+                                <p class="text-xs text-slate-500">Click any framework to check modular execution methods.</p>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-3">
+                                <div onclick="toggleServiceDetail('srv-admin')" class="p-4 bg-white rounded-xl border border-slate-200 cursor-pointer hover:border-sky transition space-y-2 shadow-sm">
+                                    <h5 class="text-xs font-bold text-navy flex items-center justify-between">
+                                        <span>Administrative Support</span>
+                                        <i class="fa-solid fa-chevron-down text-[10px] text-slate-400"></i>
+                                    </h5>
+                                    <p class="text-[10px] text-slate-500">Inbox Zero, scheduling audits, meeting summaries.</p>
+                                    <div id="srv-admin" class="hidden text-[10px] text-sky font-medium border-t border-slate-100 pt-2 space-y-1">
+                                        <div>• Complete vetting of general emails</div>
+                                        <div>• Setup of daily priorities and briefs</div>
+                                    </div>
+                                </div>
+
+                                <div onclick="toggleServiceDetail('srv-tech')" class="p-4 bg-white rounded-xl border border-slate-200 cursor-pointer hover:border-sky transition space-y-2 shadow-sm">
+                                    <h5 class="text-xs font-bold text-navy flex items-center justify-between">
+                                        <span>Tech & Workspace Systems</span>
+                                        <i class="fa-solid fa-chevron-down text-[10px] text-slate-400"></i>
+                                    </h5>
+                                    <p class="text-[10px] text-slate-500">Integration of tools, automation flow, API configurations.</p>
+                                    <div id="srv-tech" class="hidden text-[10px] text-sky font-medium border-t border-slate-100 pt-2 space-y-1">
+                                        <div>• Platform-to-platform mapping</div>
+                                        <div>• Setup of custom team reporting views</div>
+                                    </div>
+                                </div>
+
+                                <div onclick="toggleServiceDetail('srv-customer')" class="p-4 bg-white rounded-xl border border-slate-200 cursor-pointer hover:border-sky transition space-y-2 shadow-sm">
+                                    <h5 class="text-xs font-bold text-navy flex items-center justify-between">
+                                        <span>Customer Success & Support</span>
+                                        <i class="fa-solid fa-chevron-down text-[10px] text-slate-400"></i>
+                                    </h5>
+                                    <p class="text-[10px] text-slate-500">Exceptional stakeholder engagement and communication systems.</p>
+                                    <div id="srv-customer" class="hidden text-[10px] text-sky font-medium border-t border-slate-100 pt-2 space-y-1">
+                                        <div>• Multi-channel response templates</div>
+                                        <div>• Systematic tickets auditing & escalation</div>
+                                    </div>
+                                </div>
+
+                                <div onclick="toggleServiceDetail('srv-compliance')" class="p-4 bg-white rounded-xl border border-slate-200 cursor-pointer hover:border-sky transition space-y-2 shadow-sm">
+                                    <h5 class="text-xs font-bold text-navy flex items-center justify-between">
+                                        <span>Process Enforcement</span>
+                                        <i class="fa-solid fa-chevron-down text-[10px] text-slate-400"></i>
+                                    </h5>
+                                    <p class="text-[10px] text-slate-500">Checklist compliance monitoring and standard system audits.</p>
+                                    <div id="srv-compliance" class="hidden text-[10px] text-sky font-medium border-t border-slate-100 pt-2 space-y-1">
+                                        <div>• Systemic monitoring of task flows</div>
+                                        <div>• Verification of checklist completions</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- TAB: Invoicing -->
+                        <div id="tab-invoice" class="hidden space-y-4">
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <h4 class="font-bold text-navy text-base">Verified Sample Invoice</h4>
+                                    <p class="text-[10px] text-slate-500">Structured transaction log updated with customer communication billing.</p>
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-xs font-semibold text-slate-500 block">Invoice Reference</span>
+                                    <span class="text-xs font-bold text-navy block">#INV-0528-2026</span>
+                                </div>
+                            </div>
+
+                            <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-3 text-[11px] shadow-sm">
+                                <div class="grid grid-cols-2 gap-4 border-b border-slate-100 pb-2">
+                                    <div>
+                                        <span class="text-slate-400 block font-medium">Billed To:</span>
+                                        <span class="font-bold text-slate-700">Client Operations Inc.</span>
+                                    </div>
+                                    <div class="text-right">
+                                        <span class="text-slate-400 block font-medium">Prepared By:</span>
+                                        <span class="font-bold text-slate-700">Jeralyn Dumagan, LPT</span>
+                                    </div>
+                                </div>
+
+                                <table class="w-full text-left">
+                                    <thead>
+                                        <tr class="text-slate-400 font-semibold border-b border-slate-100">
+                                            <th class="pb-1.5">Description of Services</th>
+                                            <th class="pb-1.5 text-center">Hours</th>
+                                            <th class="pb-1.5 text-right">Rate</th>
+                                            <th class="pb-1.5 text-right">Total</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr class="border-b border-slate-100/60 text-slate-700 font-medium">
+                                            <td class="py-2">Administrative System Architecture</td>
+                                            <td class="py-2 text-center">20</td>
+                                            <td class="py-2 text-right">₱800.00</td>
+                                            <td class="py-2 text-right font-semibold">₱16,000.00</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-100/60 text-slate-700 font-medium">
+                                            <td class="py-2">Calendar & Communications Enforcement</td>
+                                            <td class="py-2 text-center">15</td>
+                                            <td class="py-2 text-right">₱800.00</td>
+                                            <td class="py-2 text-right font-semibold">₱12,000.00</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-100/60 text-slate-700 font-medium">
+                                            <td class="py-2">Customer Support & Communication Setup</td>
+                                            <td class="py-2 text-center">12</td>
+                                            <td class="py-2 text-right">₱900.00</td>
+                                            <td class="py-2 text-right font-semibold">₱10,800.00</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+
+                                <div class="flex justify-end pt-2">
+                                    <div class="w-1/2 text-right space-y-1">
+                                        <div class="flex justify-between text-slate-500 font-medium">
+                                            <span>Subtotal:</span>
+                                            <span class="font-semibold text-slate-700">₱38,800.00</span>
+                                        </div>
+                                        <div class="flex justify-between text-slate-500 font-medium">
+                                            <span>Tax/Tech Levy (2%):</span>
+                                            <span class="font-semibold text-slate-700">₱776.00</span>
+                                        </div>
+                                        <div class="flex justify-between border-t border-slate-200 pt-1.5 text-navy font-bold">
+                                            <span>Invoice Total:</span>
+                                            <span class="text-sky">₱39,576.00</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Interactive Simulator Bottom Control -->
+                        <div class="border-t border-slate-200 pt-4 flex items-center justify-between text-[10px] text-slate-400 font-semibold uppercase tracking-wider">
+                            <span>System Status: Fully Operational</span>
+                            <span>May 28, 2026 | Version 1.2</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="social-ecosystem" class="py-20 lg:py-28 px-6 bg-slate-100 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto space-y-16">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <span class="px-3.5 py-1.5 bg-navy/5 text-navy rounded-lg text-xs font-bold uppercase tracking-wider">Primary Corporate Connection</span>
+                <h2 class="text-3xl sm:text-4xl text-navy font-bold tracking-tight">The Executive LinkedIn Hub</h2>
+                <p class="text-slate-600 text-sm">
+                    Strategic omnichannel brand layout designed for seamless corporate compliance.
+                </p>
+            </div>
+
+            <!-- Enhanced LinkedIn Corporate Hub Showcase -->
+            <div class="max-w-4xl mx-auto bg-white rounded-3xl overflow-hidden shadow-premium border border-slate-200 relative group transition-all duration-500">
+                <!-- Custom Banner Background Mockup -->
+                <div class="h-44 bg-gradient-to-r from-navy via-navy-light to-sky-dark relative overflow-hidden">
+                    <div class="absolute inset-0 opacity-10 bg-[linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:20px_20px]"></div>
+                    <div class="absolute right-6 top-6 flex items-center space-x-2 bg-navy-dark/60 backdrop-blur-md px-3 py-1.5 rounded-lg border border-white/15 text-white text-[10px] font-bold">
+                        <i class="fa-solid fa-shield-halved text-gold"></i>
+                        <span>SECURED OPERATIONS ENFORCEMENT</span>
+                    </div>
+                </div>
+
+                <!-- Profile Information Panel -->
+                <div class="px-6 sm:px-10 pb-8 relative">
+                    <!-- Photo overlapping Banner -->
+                    <div class="absolute -top-16 left-6 sm:left-10 w-32 h-32 rounded-full border-4 border-white shadow-xl overflow-hidden bg-slate-300 flex-shrink-0 flex items-center justify-center">
+                        <img src="ChatGPT Image May 28, 2026, 11_42_19 AM.png" alt="Jeralyn Dumagan, LPT" class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="pt-20 flex flex-col md:flex-row md:items-start justify-between gap-6">
+                        <div class="space-y-2 max-w-xl">
+                            <div class="flex items-center space-x-2">
+                                <h3 class="text-2xl font-extrabold text-navy font-playfair leading-none">Jeralyn Dumagan</h3>
+                                <span class="bg-sky/15 text-sky text-[10px] font-bold px-2 py-0.5 rounded-md flex items-center space-x-1">
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Verified LPT</span>
+                                </span>
+                            </div>
+                            <p class="text-xs font-semibold text-slate-800 tracking-wide">
+                                Virtual Operations & System Compliance Specialist | Licensed Professional Teacher
+                            </p>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Securing Operational Stability: Exceptional Virtual Support Crafting Tailored Solutions for Online Brands. Translating high-level executive concepts into standard, teachable digital lesson workflows.
+                            </p>
+                            <div class="flex flex-wrap gap-x-4 gap-y-1 text-[11px] font-medium text-slate-400">
+                                <span><i class="fa-solid fa-location-dot text-sky-light mr-1"></i>Alegria, Caraga, Surigao del Norte, Philippines</span>
+                                <span class="text-sky font-bold hover:underline cursor-pointer"><i class="fa-solid fa-link mr-1"></i>jeralyn-dumagan-lpt</span>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <button onclick="copyToClipboard('linkedin.com/in/jeralyn-dumagan')" class="bg-navy text-white hover:bg-navy-light px-5 py-3 rounded-xl text-xs font-bold transition flex items-center justify-center space-x-2 shadow-sm border border-navy-light/10">
+                                <i class="fa-brands fa-linkedin text-stone"></i>
+                                <span>Connect on LinkedIn</span>
+                            </button>
+                            <button onclick="copyToClipboard('jeralyndy@gmail.com')" class="bg-slate-50 text-slate-700 hover:bg-slate-100 border border-slate-200 px-5 py-3 rounded-xl text-xs font-bold transition flex items-center justify-center space-x-2">
+                                <i class="fa-regular fa-envelope"></i>
+                                <span>Copy Email</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-4 border-t border-slate-150 mt-6 pt-6 text-center">
+                        <div class="p-3 bg-slate-50 rounded-2xl border border-slate-100">
+                            <span class="text-[10px] text-slate-400 block font-bold uppercase tracking-wider">Followers</span>
+                            <span class="text-lg font-bold text-navy block mt-0.5">1,420+</span>
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-2xl border border-slate-100">
+                            <span class="text-[10px] text-slate-400 block font-bold uppercase tracking-wider">Connections</span>
+                            <span class="text-lg font-bold text-navy block mt-0.5">500+</span>
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-2xl border border-slate-100">
+                            <span class="text-[10px] text-slate-400 block font-bold uppercase tracking-wider">Audits Conducted</span>
+                            <span class="text-lg font-bold text-sky block mt-0.5">24+ Brands</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Alternative Clean Networks List -->
+            <div class="grid sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="bg-white rounded-2xl p-5 border border-slate-200 hover:border-[#1877F2]/40 hover:shadow-premium transition-all duration-300 flex items-center justify-between group">
+                    <div class="flex items-center space-x-3">
+                        <span class="w-10 h-10 bg-[#1877F2]/10 text-[#1877F2] rounded-xl flex items-center justify-center text-lg"><i class="fa-brands fa-facebook"></i></span>
+                        <div>
+                            <h4 class="font-bold text-navy text-xs">Facebook Hub</h4>
+                            <p class="text-[9px] text-slate-400">Asynchronous Community</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-slate-300 group-hover:text-[#1877F2] transition"></i>
+                </a>
+
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="bg-white rounded-2xl p-5 border border-slate-200 hover:border-pink-500/40 hover:shadow-premium transition-all duration-300 flex items-center justify-between group">
+                    <div class="flex items-center space-x-3">
+                        <span class="w-10 h-10 bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] text-white rounded-xl flex items-center justify-center text-lg"><i class="fa-brands fa-instagram"></i></span>
+                        <div>
+                            <h4 class="font-bold text-navy text-xs">Instagram Log</h4>
+                            <p class="text-[9px] text-slate-400">Workspace Aesthetics</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-slate-300 group-hover:text-pink-500 transition"></i>
+                </a>
+
+                <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="bg-white rounded-2xl p-5 border border-slate-200 hover:border-black/40 hover:shadow-premium transition-all duration-300 flex items-center justify-between group">
+                    <div class="flex items-center space-x-3">
+                        <span class="w-10 h-10 bg-black text-white rounded-xl flex items-center justify-center text-lg"><i class="fa-brands fa-tiktok"></i></span>
+                        <div>
+                            <h4 class="font-bold text-navy text-xs">TikTok Vlogs</h4>
+                            <p class="text-[9px] text-slate-400">Quick Operations Tips</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-slate-300 group-hover:text-black transition"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Supplementary Showcase Section -->
+    <section class="py-20 bg-slate-50 border-t border-slate-200 px-6">
+        <div class="max-w-7xl mx-auto space-y-12">
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <span class="text-sky font-bold text-xs uppercase tracking-widest block">The Ecosystem</span>
+                <h2 class="text-3xl font-bold text-navy font-playfair">Modern Workspace & Operational Security</h2>
+                <p class="text-slate-500 text-sm">Visual representations of the secure database architectures, lesson-plan structured business folders, and inbox-zero dashboards deployed for your company.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800&auto=format&fit=crop" alt="Workspace Organization" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-navy/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-white text-xs font-bold uppercase tracking-wider bg-navy/80 px-3.5 py-1.5 rounded-lg border border-white/10">Admin Architecture</span>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-2">
+                        <h4 class="font-bold text-navy text-base">Structured Workspaces</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Organizing workspace interfaces to reduce visual friction and promote lightning-fast asynchronous operations.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1450133064473-71024230f91b?q=80&w=800&auto=format&fit=crop" alt="File & Folder Architecture" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-navy/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-white text-xs font-bold uppercase tracking-wider bg-navy/80 px-3.5 py-1.5 rounded-lg border border-white/10">Compliance Vault</span>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-2">
+                        <h4 class="font-bold text-navy text-base">Lesson-Plan File Taxonomy</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Document hierarchies designed like secondary curriculum guidelines, ensuring immediate file accessibility.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?q=80&w=800&auto=format&fit=crop" alt="Inbox & Calendar Planning" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-navy/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-white text-xs font-bold uppercase tracking-wider bg-navy/80 px-3.5 py-1.5 rounded-lg border border-white/10">Enforcement Strategy</span>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-2">
+                        <h4 class="font-bold text-navy text-base">Calendar Security Locks</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Strict timezone audits, absolute conflict guardrails, and tactical time-blocking parameters.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 lg:py-28 px-6 bg-white border-t border-slate-200">
+        <div class="max-w-4xl mx-auto bg-white p-8 sm:p-12 rounded-3xl shadow-premium border border-slate-200/60 space-y-12">
+            
+            <div class="text-center space-y-3">
+                <div class="inline-block px-3.5 py-1 bg-sky/10 rounded-full text-sky text-xs font-bold uppercase tracking-wider">Operational Alignment</div>
+                <h2 class="text-3xl sm:text-4xl text-navy font-bold tracking-tight">
+                    Initiate Your Operational Diagnostic
+                </h2>
+                <p class="text-slate-500 text-sm max-w-2xl mx-auto">
+                    Let's sync. Fill out the diagnostic intake form below to book your complimentary operational diagnostic assessment.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-12 gap-12">
+                <!-- Left Column Form inside Block -->
+                <form id="contactForm" onsubmit="submitForm(event)" class="md:col-span-7 space-y-5">
+                    <div class="space-y-1.5">
+                        <label for="clientName" class="text-xs font-bold text-navy uppercase tracking-wider block">Your Name / Title</label>
+                        <input type="text" id="clientName" required placeholder="Executive Director / Operations Manager" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-sky focus:bg-white outline-none text-xs text-slate-700 transition">
+                    </div>
+
+                    <div class="space-y-1.5">
+                        <label for="clientEmail" class="text-xs font-bold text-navy uppercase tracking-wider block">Company Email Address</label>
+                        <input type="email" id="clientEmail" required placeholder="name@company.com" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-sky focus:bg-white outline-none text-xs text-slate-700 transition">
+                    </div>
+
+                    <div class="space-y-1.5">
+                        <label for="clientProblem" class="text-xs font-bold text-navy uppercase tracking-wider block">Primary Bottleneck Description</label>
+                        <textarea id="clientProblem" rows="4" placeholder="e.g., We have a massive amount of document backlog, unmapped email paths, and we lack standardized SOPs..." class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-sky focus:bg-white outline-none text-xs text-slate-700 transition"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-sky text-white py-4 rounded-xl text-xs font-bold hover:bg-sky-dark transition duration-300 transform hover:-translate-y-0.5 shadow-md hover:shadow-sky-glow flex items-center justify-center space-x-2">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span>Submit Diagnostic Request</span>
+                    </button>
+                </form>
+
+                <!-- Right Column Contact Channels inside Block -->
+                <div class="md:col-span-5 flex flex-col justify-between space-y-8">
+                    <div class="space-y-4">
+                        <h4 class="text-sm font-bold text-navy uppercase tracking-wider">Alternative Channels</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            Prefer direct communication? Reach out directly on my verified channels or send a mail directly:
+                        </p>
+                    </div>
+
+                    <!-- Verified Social List -->
+                    <div class="space-y-3.5">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-3.5 p-3 rounded-xl border border-slate-100 hover:border-sky/30 hover:bg-slate-50/50 transition text-slate-600 hover:text-sky font-semibold text-xs">
+                            <span class="w-8 h-8 rounded-lg bg-sky/10 flex items-center justify-center text-sky text-sm">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </span>
+                            <span>LinkedIn Profile</span>
+                        </a>
+
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-3.5 p-3 rounded-xl border border-slate-100 hover:border-sky/30 hover:bg-slate-50/50 transition text-slate-600 hover:text-sky font-semibold text-xs">
+                            <span class="w-8 h-8 rounded-lg bg-sky/10 flex items-center justify-center text-sky text-sm">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </span>
+                            <span>Facebook Community</span>
+                        </a>
+
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-3.5 p-3 rounded-xl border border-slate-100 hover:border-sky/30 hover:bg-slate-50/50 transition text-slate-600 hover:text-sky font-semibold text-xs">
+                            <span class="w-8 h-8 rounded-lg bg-sky/10 flex items-center justify-center text-sky text-sm">
+                                <i class="fa-brands fa-instagram"></i>
+                            </span>
+                            <span>Instagram Insights</span>
+                        </a>
+
+                        <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-3.5 p-3 rounded-xl border border-slate-100 hover:border-sky/30 hover:bg-slate-50/50 transition text-slate-600 hover:text-sky font-semibold text-xs">
+                            <span class="w-8 h-8 rounded-lg bg-sky/10 flex items-center justify-center text-sky text-sm">
+                                <i class="fa-brands fa-tiktok"></i>
+                            </span>
+                            <span>TikTok Channel</span>
+                        </a>
+                    </div>
+
+                    <!-- Direct Contact Credentials -->
+                    <div class="border-t border-slate-100 pt-5 text-[10px] text-slate-400 font-bold space-y-1">
+                        <div><i class="fa-solid fa-envelope text-sky mr-2"></i>jeralyndy@gmail.com</div>
+                        <div><i class="fa-solid fa-phone text-sky mr-2"></i>+63 993 929 8760</div>
+                        <div><i class="fa-solid fa-location-dot text-sky mr-2"></i>Alegria, Caraga, Surigao del Norte, Philippines</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-navy text-white py-12 px-6 border-t border-white/10 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6 relative z-10">
+            
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-xl bg-sky flex items-center justify-center p-0.5">
+                    <svg class="w-8 h-8" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="45" stroke="#D4AF37" stroke-width="4"/>
+                        <rect x="35" y="44" width="28" height="20" rx="3" fill="#D4AF37"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="text-sm font-bold block leading-none">Jeralyn Dumagan<span class="text-sky">, LPT</span></span>
+                    <span class="text-[9px] text-stone-light block uppercase tracking-widest mt-0.5">Virtual Operations Partner</span>
+                </div>
+            </div>
+
+            <div class="text-xs text-stone-light text-center md:text-right space-y-1">
+                <p>&copy; 2026 Jeralyn Dumagan, LPT. All Rights Reserved. Crafted to absolute operational standards.</p>
+                <p class="text-[10px] text-slate-400"><i class="fa-solid fa-location-dot text-sky mr-1"></i>Base: Alegria, Caraga, Surigao del Norte, Philippines | <i class="fa-solid fa-envelope text-sky ml-2 mr-1"></i>jeralyndy@gmail.com</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+        // Toggle mobile menu visibility
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const icon = document.getElementById('menuIcon');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                icon.className = "fa-solid fa-xmark text-2xl";
+            } else {
+                menu.classList.add('hidden');
+                icon.className = "fa-solid fa-bars text-2xl";
+            }
+        }
+
+        // Switch tabs in Interactive Tablet Simulation
+        function switchTab(tabId) {
+            // Hide all tab screens
+            document.getElementById('tab-dash').classList.add('hidden');
+            document.getElementById('tab-tasks').classList.add('hidden');
+            document.getElementById('tab-services').classList.add('hidden');
+            document.getElementById('tab-invoice').classList.add('hidden');
+
+            // Un-highlight all sidebar elements
+            document.getElementById('tab-dash-btn').classList.remove('active-tab');
+            document.getElementById('tab-tasks-btn').classList.remove('active-tab');
+            document.getElementById('tab-services-btn').classList.remove('active-tab');
+            document.getElementById('tab-invoice-btn').classList.remove('active-tab');
+
+            // Show selected screen and highlight selected button
+            document.getElementById(tabId).classList.remove('hidden');
+            document.getElementById(tabId + '-btn').classList.add('active-tab');
+        }
+
+        // Expand individual service elements inside Core Services Tab
+        function toggleServiceDetail(detailId) {
+            const element = document.getElementById(detailId);
+            if (element.classList.contains('hidden')) {
+                element.classList.remove('hidden');
+            } else {
+                element.classList.add('hidden');
+            }
+        }
+
+        // Update task checklist execution stats
+        function updateTaskProgress() {
+            const checkboxes = document.querySelectorAll('#taskListContainer input[type="checkbox"]');
+            let checkedCount = 0;
+            checkboxes.forEach(chk => {
+                if(chk.checked) checkedCount++;
+            });
+            const percent = Math.round((checkedCount / checkboxes.length) * 100);
+            
+            // Update labels
+            document.getElementById('taskProgressPercentage').innerText = percent + "%";
+            document.getElementById('taskProgressBar').style.width = percent + "%";
+        }
+
+        // Clipboard function supporting fallback system
+        function copyToClipboard(textToCopy) {
+            const inputElement = document.createElement('input');
+            inputElement.value = textToCopy;
+            document.body.appendChild(inputElement);
+            inputElement.select();
+            try {
+                document.execCommand('copy');
+                triggerNotification(`Copied to clipboard: ${textToCopy}`);
+            } catch (err) {
+                console.error('Copy failure', err);
+            }
+            document.body.removeChild(inputElement);
+        }
+
+        // Custom non-intrusive Toast / Alert Notification System
+        function triggerNotification(message, isSuccess = true) {
+            const toast = document.getElementById('toastNotification');
+            const toastMsg = document.getElementById('toastMessage');
+            
+            toastMsg.innerText = message;
+            
+            // Slide in animation
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+            
+            // Auto hide after 4 seconds
+            setTimeout(closeToast, 4500);
+        }
+
+        function closeToast() {
+            const toast = document.getElementById('toastNotification');
+            toast.classList.remove('translate-y-0', 'opacity-100');
+            toast.classList.add('translate-y-20', 'opacity-0');
+        }
+
+        // Form Submission to trigger local email application
+        function submitForm(event) {
+            event.preventDefault();
+            const name = document.getElementById('clientName').value;
+            const email = document.getElementById('clientEmail').value;
+            const problem = document.getElementById('clientProblem').value;
+            
+            // Crafting mailto link to guarantee receipt at jeralyndy@gmail.com
+            const subject = encodeURIComponent(`Operational Diagnostic Audit Request - ${name}`);
+            const body = encodeURIComponent(`Hi Jeralyn,\n\nI filled out your website intake form.\n\nClient Name: ${name}\nClient Contact Email: ${email}\n\nOur Operational Bottleneck:\n${problem}\n\nLet's coordinate a diagnostic assessment call.\n\nBest regards,\n${name}`);
+            const mailtoUrl = `mailto:jeralyndy@gmail.com?subject=${subject}&body=${body}`;
+            
+            triggerNotification(`Form validated. Opening default email client to send to jeralyndy@gmail.com...`);
+            
+            // Small delay to let notification show, then launch mail client
+            setTimeout(() => {
+                window.location.href = mailtoUrl;
+            }, 1000);
+            
+            document.getElementById('contactForm').reset();
+        }
+
+        // Initialize state calculations on initial page load
+        window.onload = function() {
+            updateTaskProgress();
+        }
+    </script>
+
+</body>
+</html>
